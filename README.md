@@ -75,3 +75,5 @@ colors are CSS variables switched by a `dark` class on the html element.
 ## Screenshots
 
 _Add light, dark and mobile screenshots, plus Lighthouse and test results._
+# Dashboard
+Dashboard
